@@ -1,0 +1,1 @@
+An _active artist_ is one who is currently (or assumed to be) still producing hit songs. This term generally applies to any artist who had hit songs after 2009 and thus can't be completed via the _Book of Top 40 Hits_.
